@@ -1,0 +1,31 @@
+customer_id,full_name,email,signup_date,annual_spend,region
+C-1001,Ana Torres,ana.torres@example.com,2025-01-10,1250.50,North
+C-1002,Diego Ruiz,diego.ruiz@example.com,2025-01-12,890,West
+C-1003,Mara López,mara.lopez@example.com,2025-01-15,1500,South
+C-1004,Sam Chen,sam.chen@example.com,2025-01-18,740.25,East
+C-1005,Noah Patel,noah.patel@example.com,2025-01-22,0,North
+C-1006,Iris Gómez,iris.gomez@example.com,2025-01-25,2150,West
+C-1007,Eli Brown,eli.brown@example.com,2025-02-01,1320,South
+C-1008,Olga Ivanova,olga.ivanova@example.com,2025-02-04,980,East
+C-1009,Leo Kim,leo.kim@example.com,2025-02-09,1760,North
+C-1010,Bea Silva,bea.silva@example.com,2025-02-12,640,West
+C-1011,Theo Martin,not-an-email,2025-02-16,1110,South
+C-1012,Nia Okafor,nia.okafor@example.com,2025-02-20,-25,East
+C-1013,C-1013,missing.name@example.com,2025-02-24,510,North
+C-1014,Omar Haddad,omar.haddad@example.com,2025-02-28,not-a-number,West
+C-1015,Luz Herrera,luz.herrera@example.com,2025-03-02,1430,South
+C-1016,Evan Park,evan.park@example.com,2025-03-05,890,East
+C-1017,missing email,,2025-03-09,760,North
+C-1018,Mina Ali,mina.ali@example.com,2025-03-12,2040,West
+C-1019,Jules Reed,jules.reed@example.com,2025-03-15,1190,South
+C-1020,Ren Wu,ren.wu@example.com,2025-03-18,1540,East
+C-1021,Alex Rivera,alex.rivera@example.com,2025-03-22,720,North
+C-1022,Kim N'Dour,kim.ndour@example.com,2025-03-25,1880,West
+C-1023,Sol Vega,sol.vega@example.com,2025-03-28,930,South
+C-1024,Max Fischer,max.fischer@example.com,2025-04-01,1620,East
+C-1025,Pat Lee,pat.lee@example.com,2025-04-04,1120,North
+C-1026,Jamie Fox,jamie.fox@example.com,2025-04-07,680,West
+C-1027,Quinn Stone,quinn.stone@example.com,2025-04-10,1310,South
+C-1028,Rae Morgan,rae.morgan@example.com,2025-04-13,860,East
+C-1029,Casey Diaz,casey.diaz@example.com,2025-04-16,1990,North
+C-1030,Ari Singh,ari.singh@example.com,2025-04-19,1050,West

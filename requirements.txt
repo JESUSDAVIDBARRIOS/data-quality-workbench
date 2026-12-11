@@ -1,0 +1,9 @@
+streamlit>=1.41,<2
+pandas>=2.2,<3
+pyarrow>=18,<25
+boto3>=1.35,<2
+moto[server]>=5,<6
+fastapi>=0.115,<1
+uvicorn[standard]>=0.32,<1
+requests>=2.32,<3
+python-dotenv>=1,<2
