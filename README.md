@@ -1,6 +1,6 @@
-# Clearline · Local data quality workbench
+# Clearline · Data Quality Workbench
 
-A local-first demo for data intake and row-level quality review. It reads from a paginated REST API and an S3-compatible Moto bucket, supports CSV, JSON, JSONL, and Parquet, and routes records into accepted and quarantined outputs with a JSON quality report.
+A data intake and quality workbench for integrating mixed datasets and reviewing row-level issues. It reads from a paginated REST API and an S3-compatible Moto bucket, supports CSV, JSON, JSONL, and Parquet, and routes records into accepted and quarantined outputs with a JSON quality report.
 
 ## What is included
 
